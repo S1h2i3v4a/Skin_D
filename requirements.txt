@@ -1,0 +1,9 @@
+tensorflow>=2.16.0
+numpy>=1.26.0
+opencv-python-headless>=4.10.0
+Pillow>=10.3.0
+matplotlib>=3.8.4
+pandas>=2.2.2
+scikit-learn>=1.5.1
+seaborn>=0.13.2
+kagglehub
