@@ -1,0 +1,29 @@
+4x TTA Test Accuracy: 93.34%
+
+              precision    recall  f1-score   support
+
+       akiec       0.60      0.41      0.49        63
+         bcc       0.66      0.72      0.69        68
+         bkl       0.72      0.70      0.71       152
+          df       0.32      0.86      0.46         7
+     healthy       1.00      1.00      1.00      2000
+         mel       0.61      0.61      0.61       187
+          nv       0.92      0.92      0.92       996
+        vasc       0.69      0.86      0.77        21
+    vitiligo       1.00      1.00      1.00       395
+
+    accuracy                           0.93      3889
+   macro avg       0.72      0.79      0.74      3889
+weighted avg       0.93      0.93      0.93      3889
+
+
+PER-CLASS ACCURACY:
+akiec       : 41.27%
+bcc         : 72.06%
+bkl         : 70.39%
+df          : 85.71%
+healthy     : 100.00%
+mel         : 60.96%
+nv          : 91.87%
+vasc        : 85.71%
+vitiligo    : 100.00%
